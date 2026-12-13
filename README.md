@@ -232,3 +232,17 @@ Business documentation and GitHub publication are being finalised.
 ## Disclaimer
 
 This project uses a simulated retail dataset for educational and portfolio purposes. It does not represent actual company financial or customer data.
+
+## Dashboard Screenshots
+
+### 1. Executive Overview
+
+![Executive Overview](images/Executive%20Overview%20Dashboard.png)
+
+### 2. Product Performance
+
+![Product Performance](images/Product%20Performance%20Dashboard.png)
+
+### 3. Regional & Customer Analysis
+
+![Regional and Customer Analysis](images/Regional%20&%20Customer%20Analysis%20Dashboard.png)
